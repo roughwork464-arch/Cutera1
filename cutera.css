@@ -1,0 +1,821 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #fff;
+    color: #333;
+}
+
+/* Top Bar */
+.top-bar {
+    width: 100%;
+    padding: 8px;
+    background-color: #4F4E4E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: white;
+}
+
+.top-bar .phone-link {
+    color: white;
+    font-weight: 400;
+    text-decoration: none;
+    margin-left: 8px;
+    letter-spacing: normal;
+}
+
+/* Navbar */
+.nav-container {
+    width: 100%;
+    max-width: 1480px;
+    margin: 0 auto;
+    padding: 23px 0 26px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: white;
+}
+
+.navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.hamburger-btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 25px;
+    height: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.hamburger-btn span {
+    display: block;
+    width: 25px;
+    height: 4px;
+    background: #333;
+    border-radius: 2px;
+}
+
+/* Menu button */
+.open-btn {
+    font-size: 16px;
+    cursor: pointer;
+    padding: 8px 14px;
+    border-radius: 4px;
+}
+
+/* Overlay (hidden by default) */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+    z-index: 999;
+}
+
+/* Side Menu (hidden by default) */
+.side-menu {
+    position: fixed;
+    top: 0;
+    left: -360px;
+    width: 360px;
+    height: 100%;
+    background: #fff;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+    transition: 0.3s ease;
+    z-index: 1000;
+}
+
+/* When checkbox is checked → show */
+#menu-toggle:checked~.overlay {
+    opacity: 1;
+    visibility: visible;
+}
+
+#menu-toggle:checked~.overlay .side-menu {
+    left: 0;
+}
+
+/* Close button */
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 26px;
+    font-weight: bold;
+    float: right;
+    cursor: pointer;
+}
+
+/* Reset lists */
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    margin: 0;
+    padding: 0;
+}
+
+/* Highlighted sections (Home, Careers, etc.) */
+.menu-highlight li {
+    background: #eee;
+}
+
+.menu-highlight li a {
+    display: block;
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 40px;
+    padding: 0 12px;
+}
+
+/* Middle section */
+.menu-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+}
+
+.menu-list li a {
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 40px;
+    padding: 0 12px;
+    flex: 1;
+}
+
+.menu-list li span {
+    margin-right: 12px;
+}
+
+.logo-box {
+    max-width: 100%;
+    height: auto;
+    padding-left: 114px;
+    padding-top: 5.5px;
+}
+
+.logo-box img {
+    width: 100%;
+    height: auto;
+}
+
+.contact-box {
+    display: flex;
+    align-items: end;
+    gap: 8px;
+}
+
+.whatsapp-icon {
+    width: 28px;
+    height: 28px;
+}
+
+.phone-number {
+    font-size: 25px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #555;
+}
+
+/* Banner */
+.banner-section {
+    max-width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-section img {
+    width: 84%;
+    height: auto;
+    max-height: 650px;
+    object-fit: cover;
+}
+
+/* Text Container */
+.container2 {
+    padding: 40px 0 0;
+}
+
+.text-container {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.text-container h2 {
+    font-size: 37px;
+    font-weight: 600;
+}
+
+.text-container p {
+    margin: 20px 0 0;
+    padding-bottom: 22px;
+    line-height: 26px;
+    font-size: 16px;
+}
+
+.overlay-link a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #04A6DF;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.arrow-icon {
+    width: 14px;
+    height: auto;
+    display: inline-block;
+}
+
+/* Treatments */
+.treatments-section {
+    max-width: 1165px;
+    margin: 0 auto;
+    padding: 55px 0 42px;
+    font-family: sans-serif;
+}
+
+.treatments-section h2 {
+    text-align: left;
+    margin-bottom: 30px;
+    font-weight: 100;
+}
+
+.treatments-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px;
+    margin-top: 24px;
+}
+
+.treatment-item img {
+    width: 100%;
+    height: auto;
+}
+
+.treatment-item p {
+    margin: 8px 0 0;
+    font-weight: 400;
+    text-align: left;
+    line-height: 17px;
+    font-size: 18px;
+    color: black;
+}
+
+.treatment-item a {
+    text-decoration: none;
+}
+
+/* Cards */
+.cards-wrapper {
+    max-width: 1165px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    position: relative;
+    width: calc(33.333% - 25px);
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+.card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.card-overlay h5 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.card-overlay p {
+    font-size: 16px;
+    margin-bottom: 15px;
+    max-width: 180px;
+    line-height: 25px;
+}
+
+.arrow-icon {
+    width: 18px;
+    height: 18px;
+}
+
+/* Choice Section */
+.choice-section {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.choice-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.choice-container>div {
+    padding: 15px;
+    transition: 0.3s ease;
+}
+
+.choice-container img {
+    max-width: 100%;
+    height: auto;
+}
+
+.choice-container h3 {
+    font-size: 26px;
+    font-weight: 400;
+    margin: 11px 0 0;
+    color: black;
+    line-height: 35px;
+}
+
+.choice-container p {
+    line-height: 25px;
+    font-size: 16px;
+    color: black;
+    margin: 12px 0 15px;
+}
+
+.choice-container a {
+    display: flex;
+    gap: 8px;
+    text-decoration: none;
+    color: #04a6df;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Clinic */
+.clinic-container {
+    max-width: 850px;
+    background-color: #04A6DF;
+    margin: 0 auto;
+    padding: 22px 70px;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.clinic-container a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.clinic-container img {
+    width: 28px;
+    height: auto;
+}
+
+.brands-image {
+    padding: 47px 0 20px;
+    text-align: center;
+}
+
+/* Footer */
+.footer-logo {
+    text-align: center;
+    background-color: #f5f9fa;
+    padding: 45px 0 30px;
+}
+
+.footer-logo p {
+    font-size: 13px;
+    margin: 13px 0;
+}
+
+.footer-logo ul {
+    display: flex;
+    list-style-type: none;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #222;
+    text-align: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.footer-logo li a {
+    color: black;
+    text-decoration: none;
+}
+
+.social-icons {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 28px 0 10px;
+}
+
+.social-icons img {
+    width: 100%;
+    height: auto;
+}
+
+/* Blog */
+.blog-section {
+    padding: 40px 20px;
+}
+
+.blog-container {
+    display: flex;
+    max-width: 1210px;
+    margin: 0 auto;
+    gap: 35px;
+    align-items: flex-start;
+}
+
+.blog-image {
+    flex: 1 1 50%;
+}
+
+.blog-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 2px;
+}
+
+.blog-content {
+    flex: 1 1 50%;
+}
+
+.blog-content h1 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.blog-content p {
+    font-size: 16px;
+    line-height: 28px;
+    margin: 0 0 15px 0;
+    max-width: 550px;
+    text-align: justify;
+}
+
+.blog-content a {
+    text-decoration: none;
+    color: #04a6df;
+}
+
+/* Customer Choice - Video */
+.video-gallery {
+    max-width: 1165px;
+    margin: 0 auto;
+}
+
+.video-gallery-title {
+    padding: 60px 0 10px;
+    font-size: 28px;
+    font-weight: lighter;
+    text-align: left;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.video-gallery-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.video-gallery-grid>div {
+    position: relative;
+    flex: 1;
+    overflow: hidden;
+}
+
+.video-gallery-grid img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.shadow-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+}
+
+.video-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    color: #fff;
+    box-sizing: border-box;
+}
+
+.video-overlay p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.4;
+    flex: 1;
+    max-width: 280px;
+}
+
+.video-overlay img {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}
+
+/* Utility Classes */
+.text2 {
+    font-size: 37px;
+    color: black;
+}
+
+.text3 {
+    font-size: 37px;
+    text-align: center;
+    padding: 60px 0 30px;
+    color: black;
+}
+
+.padding {
+    padding: 40px 0 70px;
+}
+
+.arrow-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.arrow {
+    background-color: #00A9E0;
+    padding: 10px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.arrow img {
+    width: 10px;
+    height: 10px;
+}
+
+/* Superstars Section */
+.superstars-section {
+    text-align: center;
+    padding: 60px 20px;
+    background: #f7f9fa;
+}
+
+.stars-header h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.stars-header {
+    padding: 0 6px;
+    border-radius: 4px;
+}
+
+.stars-header p {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    color: black;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.stars-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.star-card {
+    flex: 1 1 180px;
+    max-width: 220px;
+}
+
+.star-card img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.star-card h5 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.star-card p {
+    font-size: 15px;
+    color: #666;
+}
+
+/* Free Consultant */
+.contact-wrapper {
+    max-width: 1165px;
+    margin: 0 auto;
+}
+
+.contact-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    width: 100%;
+    gap: 35px;
+}
+
+.contact-left {
+    background: #00A9E0;
+    flex: 0 0 67%;
+    display: flex;
+    align-items: center;
+    padding: 20px 30px;
+    color: white;
+    gap: 20px;
+}
+
+.contact-action {
+    background: #003366;
+    flex: 0 0 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-action a {
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    padding: 8px 32px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-action a:hover {
+    background: white;
+    color: #003366;
+}
+
+.talk-box {
+    position: relative;
+    display: inline-block;
+}
+
+.talk-box img {
+    width: 120px;
+    height: auto;
+}
+
+.talk-text {
+    position: absolute;
+    top: 44%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-weight: lighter;
+    font-size: 45px;
+    pointer-events: none;
+}
+
+.contact-text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.left-text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.free {
+    font-size: 15px;
+    font-weight: bold;
+    background: white;
+    color: #00A9E0;
+    padding: 2px 8px;
+    border-radius: 2px;
+    align-self: flex-start;
+}
+
+.text1 {
+    font-size: 36px;
+}
+
+.whatsapp {
+    font-size: 42px;
+    letter-spacing: 0.63px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.whatsapp img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+
+
+
+
+
+
+
+/* Overlay when active */
+.overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Side menu when overlay is active */
+.overlay.active .side-menu {
+  left: 0;
+}
